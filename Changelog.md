@@ -2,6 +2,22 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[CSSDesigner 4.5](http://romanysoft.github.io/CSSDesigner/versions.html#) - 2016-04-24
+
+* [Fixed] Fix session.enableNetworkEmulation(options) API not working.
+* [Fixed] Fix WebContents.executeJavaScript(code) not working when called during a resource load after page is loaded.
+* [Fixed] Fix occasional exception when removing a reference to a remote object.
+* [Fixed] Fix idle GC not working in the main process.
+* [Fixed] Fix the race condition between did-fail-load and did-finish-load events.
+* [Fixed] Fix wrong default transparent background for frameless window.
+* [Fixed] Fix SSL certificate information not showing in the Security tab.
+* [Fixed] Fix notification not showing when Application User Model ID is set.
+* [Fixed] Fix crash when closing a window in its blur event handler.
+* [Fixed] Fix support with NVDA/JAWS screen readers.
+* [Fixed] Fix backgroundColor of BrowserWindow not displaying correctly.
+
+---
+
 [CSSDesigner 4.4](http://romanysoft.github.io/CSSDesigner/versions.html#) - 2016-04-08
 
 * [Fixed] some bugs fixed.
