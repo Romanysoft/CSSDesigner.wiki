@@ -1,6 +1,12 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
 ---
+[CSSDesigner 4.6](http://romanysoft.github.io/CSSDesigner/versions.html#) - 2016-06-15
+* [Fixed] Fix drag and drop invalid
+* [Fixed] Fix color control values can not be displayed
+
+
+---
 
 [CSSDesigner 4.5](http://romanysoft.github.io/CSSDesigner/versions.html#) - 2016-04-24
 
