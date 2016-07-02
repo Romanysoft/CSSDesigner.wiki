@@ -1,14 +1,22 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+
 ---
-[CSSDesigner 4.6](http://romanysoft.github.io/CSSDesigner/versions.html#) - 2016-06-15
+
+[CSSDesigner 4.7](https://romanysoft.github.io/CSSDesigner/versions) - 2016-07-02
+* [Fixed] some bugs fixed.
+* [Improved] optimized CSSDesigner resources’ kernel loads
+
+---
+
+[CSSDesigner 4.6](https://romanysoft.github.io/CSSDesigner/versions) - 2016-06-15
 * [Fixed] Fix drag and drop invalid
 * [Fixed] Fix color control values can not be displayed
 
 
 ---
 
-[CSSDesigner 4.5](http://romanysoft.github.io/CSSDesigner/versions.html#) - 2016-04-24
+[CSSDesigner 4.5](https://romanysoft.github.io/CSSDesigner/versions) - 2016-04-24
 
 * [Fixed] Fix session.enableNetworkEmulation(options) API not working.
 * [Fixed] Fix WebContents.executeJavaScript(code) not working when called during a resource load after page is loaded.
@@ -24,7 +32,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
-[CSSDesigner 4.4](http://romanysoft.github.io/CSSDesigner/versions.html#) - 2016-04-08
+[CSSDesigner 4.4](https://romanysoft.github.io/CSSDesigner/versions) - 2016-04-08
 
 * [Fixed] some bugs fixed.
 
