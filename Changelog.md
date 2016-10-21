@@ -3,6 +3,13 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[CSSDesigner 4.7.2](https://romanysoft.github.io/CSSDesigner/versions) - 2016-10-21
+* [New] Upgrade User Interface.
+* [Upgrade] Kernel upgrade.
+* [Bugs] Fixed some bugs.
+
+---
+
 [CSSDesigner 4.7.1](https://romanysoft.github.io/CSSDesigner/versions) - 2016-10-02
 * [Fixed] some bugs fixed.
 
