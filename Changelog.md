@@ -1,6 +1,12 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
 
+----
+
+[CSSDesigner 5.0](https://romanysoft.github.io/CSSDesigner/versions) - 2017-01-19
+
+* [Upgrade] Kernel upgrade.
+* [Bugs] Fixed some bugs.
 
 ----
 
